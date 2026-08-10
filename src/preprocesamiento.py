@@ -65,8 +65,7 @@ def estimar_posibilidad_atasco(df_agrupado, estacion, sentido, fecha_hora, predi
 
     historico_contexto = df_agrupado[
         (df_agrupado['estacion_id'] == estacion) &
-        (df_agrupado['sentido'] == sentido) &
-        (df_agrupado['hora'] == hora)
+        (df_agrupado['sentido'] == sentido)
     ]['total_vehiculos']
 
     if historico_contexto.empty:
